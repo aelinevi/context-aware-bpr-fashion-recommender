@@ -2,7 +2,7 @@
 
 | Thesis section / evidence | Original notebook and code marker | Archived run |
 |---|---|---|
-| III Dataset, EDA, and Rule-Based Context Module | dataset_TA, cells 17–28 for activity, extract_material, map_season and articles_final export. Exact EDA-figure notebook remains unverified. | Metadata and raw data excluded |
+| III Dataset, EDA, and Rule-Based Context Module | dataset_TA, cells 17–28 for activity, extract_material, map_season and articles_final export. EDA_TA, cell 1, implements the at-least-five-transactions cohort, unique-pair sparsity, and EDA plots. Exact numerical reproduction remains unverified. | Metadata and raw data excluded |
 | III preprocessing and IV Pure BPR V4 | CABPR_GLOBAL_TEMPORAL_V4, cell 3 (configuration), preprocessing and epoch evaluation cells | [baseline](../results/baseline/) |
 | III contextual BPR and IV V5/control/tuning | CABPR_GLOBAL_TEMPORAL_V5_CONTEXT_NEG_SAMPLING, cell 13 (v5_ca_half_embedding) | [context-aware](../results/context_aware/) |
 | IV locked Item-KNN validation and historical test | CABPR_V5_KNN_RETRIEVAL_TRAIN_ONLY (cells 6–7) and CABPR_V5_ITEMKNN_LOCKED_VALIDATION_AUDIT (cell 5, sparse co-occurrence). CABPR_V5_ITEMKNN_LOCKED_TEMPORAL_TEST loads the locked graph. The BIMBINGAN_CELL_PER_CELL and FOKUS standalone notebooks are supporting notebooks with corresponding knn_prior interfaces. The locked audit and test are the primary sources for the reported results. | [hybrid](../results/hybrid/) |
@@ -44,3 +44,4 @@ Cell numbers are one-based and include Markdown cells. Source cells were preserv
 
 - [CABPR_VALIDASI_TEMPORAL_STANDALONE](../notebooks/05_temporal_recent90/CABPR_VALIDASI_TEMPORAL_STANDALONE.ipynb) came from lanjutan v5 retrain/CABPR_VALIDASI_TEMPORAL_STANDALONE.ipynb. Original SHA-256 f3faeff508615787c12cbc0d65635687220a82939ebfee3ba1673651fe4b75db.
 - [CABPR_MASTER_REKAP_SEMUA_EKSPERIMEN](../notebooks/08_user_analysis/CABPR_MASTER_REKAP_SEMUA_EKSPERIMEN.ipynb) came from lanjutan v5/CABPR_MASTER_REKAP_SEMUA_EKSPERIMEN.ipynb. Original SHA-256 3c49d25e29cac92157a2ea28732a8a9cdc9bf14ec6cc7a3168b8d110980496f7.
+- [EDA_TA](../notebooks/01_data_preparation/EDA_TA.ipynb) came from the original TA folder on the D: drive. Original SHA-256: 3f9a9c18cbd20f7d5b213e012c6773fe1b3f3ff38e5893c0dabed01729618e49. Cell 1 contains the EDA and figure exports.

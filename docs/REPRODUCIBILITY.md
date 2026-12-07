@@ -2,7 +2,7 @@
 
 Use the original H&M transactions, articles metadata, and only the customer files required by the selected notebook, subject to dataset terms. Point V4 DATA_DIR at the local data folder containing transactions and articles_final.csv. dataset_TA.ipynb uses Colab-style paths. Its extract_material function is present, but the call building the material column was not established in the saved workflow. The archived article metadata is not distributed and row-order joins should be checked against product IDs.
 
-1. Run the dataset metadata notebook where its inputs are available, then V4 to generate the temporal cache, manifest, and baseline_best.npz.
+1. For descriptive EDA, run EDA_TA.ipynb with articles.csv, customers.csv, and transactions_train.csv in the working directory. Separately run the dataset metadata notebook, then V4 to generate the temporal cache, manifest, and baseline_best.npz.
 2. Run V5 against the same V4 encoding and checkpoint. The final audit identifies context_best_57da79f90a5e397d.npz and the half-embedding scoring configuration.
 3. Use the train-only KNN notebook and locked validation audit to build or locate itemknn_train_c758caa0a8c7fa0e4938.npz. The locked temporal test reads an existing graph and validation protocol.
 4. Use CABPR_VALIDASI_TEMPORAL_STANDALONE for the chronology derived from raw validation targets. For the recency audit and fine-tuning, use CABPR_V5_TEMPORAL_DRIFT_FINETUNE_PATCH_ITEM_IDS. The final audit refers to raw_val_first_month_75178160b5912c16.npz, train_day_exact_0ccd52947d2731b8c3.npz and recent_90d_best_4f3df0adecd7fa7a9e.npz. The temporal validation notebook also contains a separate synthetic diagnostic cell. Its actual-data evaluation is the relevant workflow.
