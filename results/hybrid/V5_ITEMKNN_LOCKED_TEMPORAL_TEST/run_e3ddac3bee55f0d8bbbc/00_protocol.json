@@ -1,0 +1,41 @@
+{
+  "version": "locked-v5-itemknn-temporal-test-v1",
+  "v4_sig": "846928d506b1d8fd",
+  "v5_sig": "57da79f90a5e397d",
+  "prep_sig": "16dcdb3c29aa3bc6",
+  "graph_sig": "c758caa0a8c7fa0e4938",
+  "audit_protocol_stamp": {
+    "size": 1055,
+    "mtime_ns": 1794568290909779900
+  },
+  "graph_cap": 6,
+  "max_neighbors": 64,
+  "min_cooccurrence": 2,
+  "v4_stamp": {
+    "size": 235509832,
+    "mtime_ns": 1793953548259330000
+  },
+  "v5_stamp": {
+    "size": 235516714,
+    "mtime_ns": 1794036427465724000
+  },
+  "graph_stamp": {
+    "size": 5243481,
+    "mtime_ns": 1794566444323506900
+  },
+  "cache_stamp": {
+    "size": 721777890,
+    "mtime_ns": 1793952726095216000
+  },
+  "test_users_sha256": "044d416075059270cb5d485f8721790b9a2273023be0172aed0e243493383d5a",
+  "gamma": 0.5,
+  "knn_weight": 8.0,
+  "pop_weight": 0.0,
+  "history_sources": 12,
+  "batch": 8,
+  "chunk": 512,
+  "bootstrap": 2000,
+  "permutation": 1999,
+  "seed": 20261114,
+  "retrospective_test": true
+}

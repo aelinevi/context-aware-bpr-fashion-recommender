@@ -1,0 +1,147 @@
+{
+  "split": "test",
+  "n_users": 300523,
+  "fixed_selection_from_validation": [
+    "V5_TAKNN_h180_w10",
+    "v5",
+    0.0,
+    10.0,
+    180
+  ],
+  "baseline_reproduction_passed": true,
+  "primary_vs_locked_knn": {
+    "reference": "V5_KNN_locked",
+    "challenger": "V5_TimeAware_locked",
+    "n_users": 300523,
+    "reference_ndcg10": 0.011218923261652868,
+    "challenger_ndcg10": 0.01094298027533034,
+    "delta_ndcg10": -0.0002759429863225283,
+    "relative_gain_pct": -2.45962094478106,
+    "bootstrap_ci95": [
+      -0.0003860150596110595,
+      -0.00016401700684549013
+    ],
+    "paired_permutation_p_two_sided": 0.0005,
+    "challenger_win_n": 5390,
+    "reference_win_n": 7764,
+    "tie_n": 287369,
+    "reference_hit_rate10": 0.04932401180608473,
+    "challenger_hit_rate10": 0.04854536923962559,
+    "only_challenger_hit10": 2298,
+    "only_reference_hit10": 2532,
+    "mcnemar_hit10_exact_p": 0.000798836658945361
+  },
+  "comparisons": [
+    {
+      "reference": "V5_KNN_locked",
+      "challenger": "V5_TimeAware_locked",
+      "n_users": 300523,
+      "reference_ndcg10": 0.011218923261652868,
+      "challenger_ndcg10": 0.01094298027533034,
+      "delta_ndcg10": -0.0002759429863225283,
+      "relative_gain_pct": -2.45962094478106,
+      "bootstrap_ci95": [
+        -0.0003860150596110595,
+        -0.00016401700684549013
+      ],
+      "paired_permutation_p_two_sided": 0.0005,
+      "challenger_win_n": 5390,
+      "reference_win_n": 7764,
+      "tie_n": 287369,
+      "reference_hit_rate10": 0.04932401180608473,
+      "challenger_hit_rate10": 0.04854536923962559,
+      "only_challenger_hit10": 2298,
+      "only_reference_hit10": 2532,
+      "mcnemar_hit10_exact_p": 0.000798836658945361
+    },
+    {
+      "reference": "V5_Joint_original",
+      "challenger": "V5_TimeAware_locked",
+      "n_users": 300523,
+      "reference_ndcg10": 0.010009796724169618,
+      "challenger_ndcg10": 0.01094298027533034,
+      "delta_ndcg10": 0.0009331835511607208,
+      "relative_gain_pct": 9.322702317295416,
+      "bootstrap_ci95": [
+        0.0007316291254174715,
+        0.001137465731204033
+      ],
+      "paired_permutation_p_two_sided": 0.0005,
+      "challenger_win_n": 7741,
+      "reference_win_n": 11071,
+      "tie_n": 281711,
+      "reference_hit_rate10": 0.045204526774988936,
+      "challenger_hit_rate10": 0.04854536923962559,
+      "only_challenger_hit10": 6233,
+      "only_reference_hit10": 5229,
+      "mcnemar_hit10_exact_p": 6.954337375112904e-21
+    },
+    {
+      "reference": "V4_BPR_standard",
+      "challenger": "V5_TimeAware_locked",
+      "n_users": 300523,
+      "reference_ndcg10": 0.008969557231961309,
+      "challenger_ndcg10": 0.01094298027533034,
+      "delta_ndcg10": 0.0019734230433690303,
+      "relative_gain_pct": 22.001342901711073,
+      "bootstrap_ci95": [
+        0.001760103975870428,
+        0.002176961022086489
+      ],
+      "paired_permutation_p_two_sided": 0.0005,
+      "challenger_win_n": 8990,
+      "reference_win_n": 9525,
+      "tie_n": 282008,
+      "reference_hit_rate10": 0.03928817428283359,
+      "challenger_hit_rate10": 0.04854536923962559,
+      "only_challenger_hit10": 7524,
+      "only_reference_hit10": 4742,
+      "mcnemar_hit10_exact_p": 2.4427697178986893e-140
+    },
+    {
+      "reference": "V4_TimeAware_same",
+      "challenger": "V5_TimeAware_locked",
+      "n_users": 300523,
+      "reference_ndcg10": 0.01041202622189454,
+      "challenger_ndcg10": 0.01094298027533034,
+      "delta_ndcg10": 0.0005309540534357991,
+      "relative_gain_pct": 5.0994306210956575,
+      "bootstrap_ci95": [
+        0.00034336856202865434,
+        0.0007067821384899469
+      ],
+      "paired_permutation_p_two_sided": 0.0005,
+      "challenger_win_n": 7605,
+      "reference_win_n": 9807,
+      "tie_n": 283111,
+      "reference_hit_rate10": 0.04419295694505911,
+      "challenger_hit_rate10": 0.04854536923962559,
+      "only_challenger_hit10": 5604,
+      "only_reference_hit10": 4296,
+      "mcnemar_hit10_exact_p": 1.5942575936026793e-39
+    },
+    {
+      "reference": "V5_Joint_original",
+      "challenger": "V5_KNN_locked",
+      "n_users": 300523,
+      "reference_ndcg10": 0.010009796724169618,
+      "challenger_ndcg10": 0.011218923261652868,
+      "delta_ndcg10": 0.0012091265374832491,
+      "relative_gain_pct": 12.079431488990156,
+      "bootstrap_ci95": [
+        0.0010173113600585762,
+        0.0013970255239158895
+      ],
+      "paired_permutation_p_two_sided": 0.0005,
+      "challenger_win_n": 7150,
+      "reference_win_n": 10054,
+      "tie_n": 283319,
+      "reference_hit_rate10": 0.045204526774988936,
+      "challenger_hit_rate10": 0.04932401180608473,
+      "only_challenger_hit10": 5185,
+      "only_reference_hit10": 3947,
+      "mcnemar_hit10_exact_p": 1.9487641590432857e-38
+    }
+  ],
+  "warning": "Retrospective exploratory test; TEST V4/V5/KNN outcomes known from prior experiments; no retuning."
+}

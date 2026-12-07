@@ -1,0 +1,17 @@
+{
+  "selected_from_tune": "V5_KNN8_plus_RP3_b0_w4",
+  "selected_spec": [
+    "V5_KNN8_plus_RP3_b0_w4",
+    "v5",
+    8.0,
+    4.0,
+    0
+  ],
+  "best_single_rp": "V5_RP3_b0_w8",
+  "locked8_tune_ndcg10": 0.009541866088906925,
+  "selected_tune_ndcg10": 0.0098418158011304,
+  "selected_is_new": true,
+  "tune_only": true,
+  "no_test_tuning": true,
+  "warning": "Repeated historical validation: exploratory selection, not blind."
+}

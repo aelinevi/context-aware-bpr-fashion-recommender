@@ -1,0 +1,56 @@
+{
+  "version": "knn-locked-holdout-v1",
+  "source_run_sig": "f3d55fcaa6e0fe577fb2",
+  "v4_sig": "846928d506b1d8fd",
+  "v5_sig": "57da79f90a5e397d",
+  "prep_sig": "16dcdb3c29aa3bc6",
+  "graph_sig": "c758caa0a8c7fa0e4938",
+  "source_cache_stamp": {
+    "size": 721777890,
+    "mtime_ns": 1793952726095216000
+  },
+  "v5_checkpoint_stamp": {
+    "size": 235516714,
+    "mtime_ns": 1794036427465724000
+  },
+  "locked_pop": 0.0,
+  "locked_knn": 8.0,
+  "n_eval": 50000,
+  "audit_seed": 20261113,
+  "users_sha256": "e2ddd6ffd3e791cfb646c5753a93a6ec42d8bb9203d94e0ea5fc962a59f698e6",
+  "chunk_users": 256,
+  "batch_users": 8,
+  "bootstrap_reps": 2000,
+  "permutation_reps": 1999,
+  "models": [
+    [
+      "V5_original",
+      "V5",
+      0.0,
+      0.0
+    ],
+    [
+      "V5_KNN_locked",
+      "V5",
+      0.0,
+      8.0
+    ],
+    [
+      "V4_standard",
+      "V4",
+      0.0,
+      0.0
+    ],
+    [
+      "V4_KNN_same",
+      "V4",
+      0.0,
+      8.0
+    ]
+  ],
+  "K_LIST": [
+    5,
+    10,
+    20
+  ]
+}

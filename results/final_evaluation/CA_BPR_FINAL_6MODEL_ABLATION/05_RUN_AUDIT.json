@@ -1,0 +1,99 @@
+{
+  "status": "COMPLETE",
+  "protocol": {
+    "version": "final-6model-ablation-v1.0.0",
+    "source_signature": "997270bf61213ed801",
+    "models": [
+      "bpr_pure_original",
+      "v5_original__pure",
+      "recent90__pure",
+      "v5_original__knn8_original",
+      "recent90__knn8_original",
+      "recent90__knn8_tail6",
+      "v5_original__season_only",
+      "v5_original__activity_only",
+      "v5_original__no_context_inference"
+    ],
+    "pairs": [
+      [
+        "v5_original__pure",
+        "bpr_pure_original"
+      ],
+      [
+        "recent90__pure",
+        "v5_original__pure"
+      ],
+      [
+        "v5_original__knn8_original",
+        "v5_original__pure"
+      ],
+      [
+        "recent90__knn8_original",
+        "v5_original__knn8_original"
+      ],
+      [
+        "recent90__knn8_original",
+        "recent90__pure"
+      ],
+      [
+        "recent90__knn8_tail6",
+        "recent90__knn8_original"
+      ],
+      [
+        "v5_original__pure",
+        "v5_original__season_only"
+      ],
+      [
+        "v5_original__pure",
+        "v5_original__activity_only"
+      ],
+      [
+        "v5_original__season_only",
+        "v5_original__activity_only"
+      ],
+      [
+        "v5_original__season_only",
+        "v5_original__no_context_inference"
+      ],
+      [
+        "v5_original__activity_only",
+        "v5_original__no_context_inference"
+      ],
+      [
+        "v5_original__pure",
+        "v5_original__no_context_inference"
+      ]
+    ],
+    "n_users": 5000,
+    "cohort_sha256": "af8021842d997a9da3357544eed13330b1d927fa3b57a86603915b16e725f269",
+    "batch_users": 8,
+    "chunk_users": 80,
+    "bootstrap_reps": 1999,
+    "synthetic": false,
+    "aggregation": "macro across eligible user-months; cluster inference by user",
+    "ablation": "inference only; same joint-trained parameters",
+    "warning": "Exploratory reused validation; no tuning or test access."
+  },
+  "source_paths": {
+    "bpr": "E:\\TA\\GLOBAL_TEMPORAL_V4\\checkpoints\\baseline_best.npz",
+    "v5": "E:\\TA\\GLOBAL_TEMPORAL_V5_CA_NEG\\checkpoints\\context_best_57da79f90a5e397d.npz",
+    "graph": "E:\\TA\\V5_ITEMKNN_TRAIN_ONLY\\graphs\\itemknn_train_c758caa0a8c7fa0e4938.npz",
+    "temporal": "E:\\TA\\CA_BPR_TEMPORAL_CONTEXT_VALIDATION\\raw_val_first_month_75178160b5912c16.npz",
+    "cache": "E:\\TA\\GLOBAL_TEMPORAL_V4\\cache\\prepared_16dcdb3c29aa3bc6.npz",
+    "manifest": "E:\\TA\\GLOBAL_TEMPORAL_V4\\cache\\manifest_16dcdb3c29aa3bc6.json"
+  },
+  "recent90_checkpoint": "E:\\TA\\CA_BPR_V5_TEMPORAL_DRIFT_BIMBINGAN\\checkpoints\\recent_90d_best_4f3df0adecd7fa7a9e.npz",
+  "chronology_file": "E:\\TA\\CA_BPR_V5_TEMPORAL_DRIFT_BIMBINGAN\\train_day_exact_0ccd52947d2731b8c3.npz",
+  "graph_shape": [
+    91731,
+    64
+  ],
+  "n_items": 91731,
+  "n_distinct_users": 5000,
+  "n_user_months": 6819,
+  "same_cohort": true,
+  "no_training": true,
+  "no_tuning": true,
+  "test_accessed": false,
+  "ablation_type": "inference-only"
+}

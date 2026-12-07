@@ -1,0 +1,55 @@
+{
+  "version": "v5-time-aware-knn-recent-source-validation-v1",
+  "v4_sig": "846928d506b1d8fd",
+  "v5_sig": "57da79f90a5e397d",
+  "prep_sig": "16dcdb3c29aa3bc6",
+  "cache_stamp": {
+    "size": 721777890,
+    "mtime_ns": 1793952726095216000
+  },
+  "v5_stamp": {
+    "size": 235516714,
+    "mtime_ns": 1794036427465724000
+  },
+  "knn_graph_sig": "c758caa0a8c7fa0e4938",
+  "knn_graph_stamp": {
+    "size": 5243481,
+    "mtime_ns": 1794566444323506900
+  },
+  "knn_source_protocol": "run_f3d55fcaa6e0fe577fb2",
+  "date_sig": "7a4e25c12c16bd0b517f",
+  "date_stamp": {
+    "size": 33733076,
+    "mtime_ns": 1794808942912390100
+  },
+  "val_start": "2020-05-07",
+  "half_lives": [
+    30,
+    90,
+    180,
+    365
+  ],
+  "time_weights": [
+    6.0,
+    8.0,
+    10.0
+  ],
+  "blend_weights": [
+    2.0,
+    4.0,
+    6.0
+  ],
+  "n_tune": 4500,
+  "n_confirm": 15000,
+  "batch_users": 8,
+  "chunk_users": 256,
+  "seed": 20261116,
+  "gamma": 0.5,
+  "knn_weight": 8.0,
+  "k_list": [
+    5,
+    10,
+    20
+  ],
+  "smoke": false
+}

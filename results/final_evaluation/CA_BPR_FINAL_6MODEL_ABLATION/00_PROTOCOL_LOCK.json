@@ -1,0 +1,74 @@
+{
+  "version": "final-6model-ablation-v1.0.0",
+  "source_signature": "997270bf61213ed801",
+  "models": [
+    "bpr_pure_original",
+    "v5_original__pure",
+    "recent90__pure",
+    "v5_original__knn8_original",
+    "recent90__knn8_original",
+    "recent90__knn8_tail6",
+    "v5_original__season_only",
+    "v5_original__activity_only",
+    "v5_original__no_context_inference"
+  ],
+  "pairs": [
+    [
+      "v5_original__pure",
+      "bpr_pure_original"
+    ],
+    [
+      "recent90__pure",
+      "v5_original__pure"
+    ],
+    [
+      "v5_original__knn8_original",
+      "v5_original__pure"
+    ],
+    [
+      "recent90__knn8_original",
+      "v5_original__knn8_original"
+    ],
+    [
+      "recent90__knn8_original",
+      "recent90__pure"
+    ],
+    [
+      "recent90__knn8_tail6",
+      "recent90__knn8_original"
+    ],
+    [
+      "v5_original__pure",
+      "v5_original__season_only"
+    ],
+    [
+      "v5_original__pure",
+      "v5_original__activity_only"
+    ],
+    [
+      "v5_original__season_only",
+      "v5_original__activity_only"
+    ],
+    [
+      "v5_original__season_only",
+      "v5_original__no_context_inference"
+    ],
+    [
+      "v5_original__activity_only",
+      "v5_original__no_context_inference"
+    ],
+    [
+      "v5_original__pure",
+      "v5_original__no_context_inference"
+    ]
+  ],
+  "n_users": 5000,
+  "cohort_sha256": "af8021842d997a9da3357544eed13330b1d927fa3b57a86603915b16e725f269",
+  "batch_users": 8,
+  "chunk_users": 80,
+  "bootstrap_reps": 1999,
+  "synthetic": false,
+  "aggregation": "macro across eligible user-months; cluster inference by user",
+  "ablation": "inference only; same joint-trained parameters",
+  "warning": "Exploratory reused validation; no tuning or test access."
+}

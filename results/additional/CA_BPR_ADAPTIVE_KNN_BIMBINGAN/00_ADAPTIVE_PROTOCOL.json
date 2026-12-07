@@ -1,0 +1,35 @@
+{
+  "signature": "ade05d9c971267bfa5",
+  "source_run": "E:\\TA\\CA_BPR_FOKUS_V5_FINAL",
+  "source_signature": "9966c93d8c23043b2c",
+  "version": "cabpr-adaptive-gate-1.0.0",
+  "model_baseline": "Pure BPR V4: P@Q.T+B ONLY; NO season, activity, KNN.",
+  "validation_status": "EXPLORATORY, previously reused, NOT a blind independent test.",
+  "adaptive_feature": "TRAIN history length ONLY, no validation target leakage",
+  "n_tune_users": 1800,
+  "n_confirm_users": 15000,
+  "parity": [
+    {
+      "month": 5,
+      "n_users": 3,
+      "v5_parity": true,
+      "knn8_parity": true,
+      "pure_bpr_no_context": true
+    },
+    {
+      "month": 6,
+      "n_users": 3,
+      "v5_parity": true,
+      "knn8_parity": true,
+      "pure_bpr_no_context": true
+    },
+    {
+      "month": 7,
+      "n_users": 3,
+      "v5_parity": true,
+      "knn8_parity": true,
+      "pure_bpr_no_context": true
+    }
+  ],
+  "source_cohort_user_disjoint": true
+}

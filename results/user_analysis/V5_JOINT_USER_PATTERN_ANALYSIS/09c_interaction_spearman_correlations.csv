@@ -1,0 +1,4 @@
+﻿x,y,spearman_rho,n_users
+n_train_transactions_raw,ndcg10_bpr,0.013968265342422183,324826
+n_train_transactions_raw,ndcg10_v5,0.015922836685893876,324826
+n_train_transactions_raw,delta_ndcg10,0.007463219169078072,324826

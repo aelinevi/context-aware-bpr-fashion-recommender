@@ -1,0 +1,13 @@
+{
+  "sig": "57da79f90a5e397d",
+  "selected_ca_by_tune_users": "v5_ca_half_embedding",
+  "comparison_names": [
+    "v4_baseline",
+    "v4_fixed030",
+    "v5_control_fixed030",
+    "v5_ca_half_embedding",
+    "v5_control"
+  ],
+  "tune_users": 3000,
+  "note": "Validation exploratory. Previous V4 test already viewed. No independent final test."
+}

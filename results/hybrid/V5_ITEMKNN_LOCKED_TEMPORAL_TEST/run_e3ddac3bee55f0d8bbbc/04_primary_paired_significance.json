@@ -1,0 +1,30 @@
+{
+  "split": "test",
+  "n_users": 300523,
+  "primary_metric": "mean user NDCG@10",
+  "model_baseline": "V5_Joint_original",
+  "model_treatment": "V5_KNN_locked",
+  "selected_from_validation": {
+    "knn_weight": 8.0,
+    "pop_weight": 0.0
+  },
+  "baseline_reproduction_passed": true,
+  "mean_ndcg10_v5": 0.010009796724169618,
+  "mean_ndcg10_hybrid": 0.011218923261652868,
+  "absolute_delta": 0.0012091265374832491,
+  "relative_gain_pct": 12.079431488990156,
+  "paired_bootstrap_ci95": [
+    0.0010201513341631149,
+    0.0014018725982728156
+  ],
+  "paired_permutation_p_two_sided": 0.0005,
+  "hybrid_users_win": 7150,
+  "v5_users_win": 10054,
+  "users_tie": 283319,
+  "only_hybrid_hit10": 5185,
+  "only_v5_hit10": 3947,
+  "hit10_mcnemar_exact_p": 1.9487641590432857e-38,
+  "v4_knn_ndcg10": 0.010097902385970726,
+  "v4_standard_ndcg10": 0.008969557231961309,
+  "warning": "Exploratory retrospective test. V4 and V5 test performance was known before hybrid evaluation."
+}

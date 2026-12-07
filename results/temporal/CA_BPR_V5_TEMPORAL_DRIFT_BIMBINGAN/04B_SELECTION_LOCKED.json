@@ -1,0 +1,10 @@
+{
+  "selected_on_tune": "recent_180d",
+  "eligible": [
+    "recent_180d",
+    "v5_original"
+  ],
+  "rules": "NDCG@10 max, F1>=98.5%, HitRate>=97.5%, unique>=90%, popularity<=103% versus original",
+  "tuning_only": true,
+  "no_confirmation_reselection": true
+}

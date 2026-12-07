@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "drift_detected": true,
+  "selected_on_tune": "recent_180d",
+  "selected_pure_new_improved": false,
+  "selected_hybrid_new_improved": false,
+  "recommended_pure": "v5_original",
+  "recommended_hybrid": "v5_original__knn8",
+  "baseline": "Pure BPR V4 P@Q.T+B ONLY: NO SEASON / ACTIVITY / KNN",
+  "confirmation_not_for_reselection": true,
+  "original_checkpoints_untouched": true,
+  "validation_warning": "Historically reused 2020 validation: exploratory; NOT blind independent test"
+}

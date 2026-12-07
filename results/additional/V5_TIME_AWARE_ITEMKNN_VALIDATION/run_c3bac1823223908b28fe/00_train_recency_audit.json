@@ -1,0 +1,13 @@
+{
+  "n_source_user_items": 8250090,
+  "missing_source_dates": 0,
+  "val_start": "2020-05-07",
+  "raw_file": "E:\\TA\\dataset\\data\\transactions_train.csv",
+  "last_train_age_days_p10_p50_p90": [
+    62.0,
+    314.0,
+    540.0
+  ],
+  "source_history_cap": 12,
+  "warning": "Dates are TRAIN-only last purchases; uses original KNN similarity graph."
+}

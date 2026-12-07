@@ -1,0 +1,15 @@
+{
+  "selected_from_tune": "V5_TAKNN_h180_w10",
+  "selected_spec": [
+    "V5_TAKNN_h180_w10",
+    "v5",
+    0.0,
+    10.0,
+    180
+  ],
+  "best_time_only": "V5_TAKNN_h180_w10",
+  "locked8_tune_ndcg10": 0.009541866088906925,
+  "selected_tune_ndcg10": 0.01025634047223462,
+  "selected_is_new": true,
+  "warning": "Exploratory reused historical validation, not blind."
+}

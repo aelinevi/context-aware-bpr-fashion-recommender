@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "source_signature": "997270bf61213ed801",
+  "cohort_sha256": "af8021842d997a9da3357544eed13330b1d927fa3b57a86603915b16e725f269",
+  "n_user_months": 6819,
+  "n_users": 5000,
+  "n_items": 91731,
+  "k": 10,
+  "calendar_months": [
+    5,
+    6,
+    7
+  ],
+  "season_categories": "exclusive labels based on original item_season_mask, All Season/Mixed/Unknown separate",
+  "activity": "target product metadata, dominant activity separately",
+  "warning": "Unobserved recommendations are not necessarily disliked; no support = NA, not zero. No training or tuning."
+}

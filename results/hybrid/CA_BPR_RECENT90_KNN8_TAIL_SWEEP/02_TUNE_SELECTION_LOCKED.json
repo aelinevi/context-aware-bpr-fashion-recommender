@@ -1,0 +1,12 @@
+{
+  "source_sig": "0639d766e317998ed8",
+  "tune_selected": "recent90__knn8_tail6",
+  "reference": "recent90__knn8_tail6",
+  "selection_only_uses_tune": true,
+  "rules": {
+    "all_metrics_non_decreasing": true,
+    "all_pop_gini_non_increasing": true,
+    "min_ndcg_lift_for_selection": 0.0,
+    "core_metric": "ndcg@10"
+  }
+}

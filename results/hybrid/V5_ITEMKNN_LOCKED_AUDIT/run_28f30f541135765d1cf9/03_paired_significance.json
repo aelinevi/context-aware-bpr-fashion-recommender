@@ -1,0 +1,26 @@
+{
+  "n_users": 50000,
+  "stage": "excluded-tune-confirm validation audit",
+  "selected_weights_locked": {
+    "pop": 0.0,
+    "knn": 8.0
+  },
+  "ndcg10_v5": 0.007475809317976236,
+  "ndcg10_hybrid": 0.009169641356021167,
+  "absolute_delta": 0.0016938320335745812,
+  "relative_gain_pct": 22.6575072477031,
+  "bootstrap_ci95": [
+    0.0013228606578074395,
+    0.0020899300220608708
+  ],
+  "paired_permutation_p_two_sided": 0.0005,
+  "sign_test_p_exploratory": 2.8940495334431034e-20,
+  "hybrid_win": 1264,
+  "v5_win": 1772,
+  "tie": 46964,
+  "hit10_only_hybrid": 815,
+  "hit10_only_v5": 751,
+  "mcnemar_hit10_p_exploratory": 0.11135417126741247,
+  "ndcg10_gain_positive_ci": true,
+  "warning": "Exploratory validation; other experiments and checkpoints used same validation split. Not blind test."
+}

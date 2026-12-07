@@ -1,0 +1,20 @@
+{
+  "n_items": 91731,
+  "prior_events": 2836172,
+  "recent_events": 2822920,
+  "n_recent_active_items": 39880,
+  "n_prior_active_items": 40900,
+  "top100_overlap": 0.16,
+  "js_divergence_bits": 0.43741813415050135,
+  "spearman_active": 0.2869914738098324,
+  "high_bias_prior_event_share": 0.05131282587938955,
+  "high_bias_recent_event_share": 0.04450781460331855,
+  "recent_end_exclusive": "2020-05-07",
+  "window_days": 90,
+  "thresholds": {
+    "max_top100_overlap": 0.65,
+    "min_js_divergence": 0.12
+  },
+  "drift_detected": true,
+  "interpretation": "Descriptive shift in TRAIN popularity, not causal proof or validation improvement"
+}

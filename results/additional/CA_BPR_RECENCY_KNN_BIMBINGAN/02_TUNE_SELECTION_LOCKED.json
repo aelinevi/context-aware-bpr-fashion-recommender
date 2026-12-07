@@ -1,0 +1,11 @@
+{
+  "source_sig": "46e52bbd99ab3db0bc",
+  "tune_selected": "recent90__knn8_tail6",
+  "baseline": "bpr_pure_original",
+  "original_pure": "v5_original__pure",
+  "recent90_pure": "recent90__pure",
+  "original_hybrid": "v5_original__knn8_original",
+  "recent90_hybrid_reference": "recent90__knn8_original",
+  "selection_only_uses_tune": true,
+  "note": "No confirmation re-selection"
+}

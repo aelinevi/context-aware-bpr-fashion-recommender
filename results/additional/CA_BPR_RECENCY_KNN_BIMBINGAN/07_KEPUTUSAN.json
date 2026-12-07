@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "selected_on_tune": "recent90__knn8_tail6",
+  "genuinely_new_hybrid_improved": true,
+  "reason": "passes exploratory statistical + quality guardrails",
+  "recommended_hybrid": "recent90__knn8_tail6",
+  "hybrid_reference_original": "v5_original__knn8_original",
+  "pure_original": "v5_original__pure",
+  "pure_recent90": "recent90__pure",
+  "primary_baseline": "Pure BPR V4 = P@Q.T+B ONLY (NO season/activity/KNN)",
+  "train_only_recency": true,
+  "no_retraining": true,
+  "selection_only_uses_tune": true,
+  "evidence_scope": "exploratory reused 2020 validation, NOT blind test"
+}

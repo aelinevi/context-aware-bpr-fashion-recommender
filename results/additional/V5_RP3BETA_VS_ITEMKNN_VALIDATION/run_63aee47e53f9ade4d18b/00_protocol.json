@@ -1,0 +1,56 @@
+{
+  "version": "v5-rp3beta-vs-locked-itemknn-validation-v2",
+  "v4_sig": "846928d506b1d8fd",
+  "v5_sig": "57da79f90a5e397d",
+  "prep_sig": "16dcdb3c29aa3bc6",
+  "cache_stamp": {
+    "size": 721777890,
+    "mtime_ns": 1793952726095216000
+  },
+  "v5_stamp": {
+    "size": 235516714,
+    "mtime_ns": 1794036427465724000
+  },
+  "knn_graph_sig": "c758caa0a8c7fa0e4938",
+  "knn_graph_stamp": {
+    "size": 5243481,
+    "mtime_ns": 1794566444323506900
+  },
+  "knn_source_protocol": "run_f3d55fcaa6e0fe577fb2",
+  "graph_cap": 6,
+  "history_sources": 12,
+  "rp_alpha": 1.0,
+  "rp_betas": [
+    0.0,
+    0.35,
+    0.7,
+    1.05
+  ],
+  "rp_neighbors": 96,
+  "rp_min_cooccurrence": 1,
+  "rp_weights": [
+    2.0,
+    5.0,
+    8.0,
+    12.0
+  ],
+  "triple_weights": [
+    2.0,
+    4.0,
+    6.0,
+    8.0
+  ],
+  "n_tune": 4500,
+  "n_confirm": 15000,
+  "batch_users": 8,
+  "chunk_users": 256,
+  "seed": 20261116,
+  "gamma": 0.5,
+  "knn_weight": 8.0,
+  "k_list": [
+    5,
+    10,
+    20
+  ],
+  "smoke": false
+}

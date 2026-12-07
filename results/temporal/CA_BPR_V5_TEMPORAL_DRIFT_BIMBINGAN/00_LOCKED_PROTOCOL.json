@@ -1,0 +1,44 @@
+{
+  "source_sig": "9591477f1c744f0baa",
+  "cohorts": {
+    "early": {
+      "n": 600,
+      "digest": "9d80f8014775f8c3cc12ce4e02f7c77a5d991278ce3db3a1352460e371e97fc1"
+    },
+    "tune": {
+      "n": 1100,
+      "digest": "20b54b4afc4799a5806ef04589f350d52086c4f690cd4a7ee15d00dcbfb2c038"
+    },
+    "confirm": {
+      "n": 6000,
+      "digest": "cd0fbd8a6b235567541d8441538a13a1f8dc95b908944acde813a650935b5066"
+    }
+  },
+  "config": {
+    "V4_DIR": "E:\\TA\\GLOBAL_TEMPORAL_V4",
+    "V5_DIR": "E:\\TA\\GLOBAL_TEMPORAL_V5_CA_NEG",
+    "TEMPORAL_DIR": "E:\\TA\\CA_BPR_TEMPORAL_CONTEXT_VALIDATION",
+    "TRANSACTIONS_CSV": "E:\\TA\\dataset\\data\\transactions_train.csv",
+    "KNN_GRAPH_FILE": "E:\\TA\\V5_ITEMKNN_TRAIN_ONLY\\graphs\\itemknn_train_c758caa0a8c7fa0e4938.npz",
+    "OUTPUT_DIR": "E:\\TA\\CA_BPR_V5_TEMPORAL_DRIFT_BIMBINGAN",
+    "CSV_CHUNK_ROWS": 400000,
+    "EPOCHS": 3,
+    "EXTRA_EVENT_DRAWS": 240000,
+    "LR": 0.0015,
+    "BIAS_LR": 0.002,
+    "BIAS_MAX_DELTA": 0.2,
+    "BIAS_ANCHOR": 0.02,
+    "P_REG": 0.002,
+    "Q_REG": 0.002,
+    "EARLY_USERS": 600,
+    "TUNE_USERS": 1100,
+    "CONFIRM_USERS": 6000,
+    "BATCH_USERS": 8,
+    "CHUNK_USERS": 80,
+    "BOOTSTRAP_REPS": 999,
+    "CHECK_PARITY": true,
+    "SYNTHETIC_TEST": false
+  },
+  "confirm_must_not_select_model": true,
+  "historical_validation_reused": true
+}

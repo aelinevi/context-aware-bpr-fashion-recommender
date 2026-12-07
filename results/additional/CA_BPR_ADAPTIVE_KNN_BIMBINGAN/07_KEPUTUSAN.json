@@ -1,0 +1,26 @@
+{
+  "run_status": "COMPLETE",
+  "selected_on_TUNE": {
+    "name": "static_knn8",
+    "short_le": -1,
+    "long_ge": 1000000000,
+    "short": 8,
+    "mid": 8,
+    "long": 8
+  },
+  "baseline": "PURE BPR V4 = P@Q.T+B only (no season/activity/KNN)",
+  "pure_model_if_no_hybrid": "v5_original",
+  "hybrid_original": "hybrid__v5_original__knn8",
+  "adaptive_ndcg10": 0.0078181851329195,
+  "knn8_ndcg10": 0.0078181851329195,
+  "selected_candidate_type": "static",
+  "selected_candidate_beats_knn8_exploratory_with_guards": false,
+  "guardrails": {
+    "F1>=98.5% original": true,
+    "HitRate>=97.5% original": true,
+    "Items unik>=90% original": true,
+    "Popularity<=103% original": true
+  },
+  "suggested_hybrid_for_bimbingan": "hybrid__v5_original__knn8",
+  "warning": "Exploratory reused validation, NOT blind test. Confirmation cannot be used to reselect a policy."
+}

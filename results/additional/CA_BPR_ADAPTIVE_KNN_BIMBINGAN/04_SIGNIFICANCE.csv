@@ -1,0 +1,5 @@
+﻿model_a,model_b,metric,n_user_months,n_unique_users,mean_diff,ci95_low,ci95_high,sign_flip_p_two_sided,ci_all_positive,user_cluster,note,holm_adjusted_p,relative_lift_pct,exploratory_positive_at_005
+v5_original,bpr_pure_original,ndcg@10,20406,15000,0.0014804752692718969,0.0011458175852966331,0.0017938169386756172,0.0006662225183211193,True,unique user ID,Exploratory reused validation,0.002664890073284477,30.813222226052805,True
+hybrid__v5_original__knn8,bpr_pure_original,ndcg@10,20406,15000,0.0030135098593931132,0.002390079401495957,0.0036907773220793997,0.0006662225183211193,True,unique user ID,Exploratory reused validation,0.002664890073284477,62.72036480794942,True
+adaptive_selected,bpr_pure_original,ndcg@10,20406,15000,0.0030135098593931132,0.0024179668526645875,0.0036608530762512583,0.0006662225183211193,True,unique user ID,Exploratory reused validation,0.002664890073284477,62.72036480794942,True
+adaptive_selected,hybrid__v5_original__knn8,ndcg@10,20406,15000,0.0,0.0,0.0,1.0,False,unique user ID,Exploratory reused validation,1.0,0.0,False

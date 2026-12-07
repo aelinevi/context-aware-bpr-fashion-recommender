@@ -1,0 +1,6 @@
+﻿model,dominant_positive_gap,n,share_within_model
+bpr_pure_original,gap_bias,699,1.0
+v5_original,gap_bias,682,0.9827089337175793
+v5_original,gap_context_embedding,12,0.01729106628242075
+v5_original_knn8,gap_knn8,114,0.16379310344827586
+v5_original_knn8,gap_normalized_v5,582,0.8362068965517241

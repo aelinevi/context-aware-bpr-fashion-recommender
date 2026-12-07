@@ -1,0 +1,9 @@
+# Verification report
+
+Static audit against the active thesis sources Metodologi-ringkas.tex and Hasil-Percobaan-dan-Analisis.tex. The final archived CSV matched all six expected NDCG@10 figures at six decimal places and all expected final model metrics under their published rounding. Catalog coverage was converted from a proportion only for presentation. The final protocol lock and run audit matched the version, eligible cohort, catalog size, bootstrap replication count, 12 comparisons, and no retraining, tuning, or test access. The historical protocol matched the independent cutoff and catalog. This audit did not execute training.
+
+Original notebooks were inspected for source, configuration, output filenames and execution metadata. Repository copies retain source cells and original filenames and omit saved outputs and metadata that might contain sensitive data. Selected aggregate result files were copied byte-for-byte and separated by original run directory. Selected notebooks contain exploratory cells and may require their local artifacts.
+
+The original dataset_TA notebook was found under Downloads. A standalone notebook producing every exact H&M EDA figure and population statistic in Chapter III was not verified. Two EDA-named notebooks under Downloads were unrelated IoT projects. The extraction function is present in dataset_TA, but the material-column call and metadata row alignment were not verified. Exact environment versions and an end-to-end run were not established.
+
+Excluded raw transactions, customer and article data, per-user evaluations and recommendations, product-level drift rows, historical per-user-month results, cohort membership, checkpoints, embeddings, NPZ files, training caches, UI prototypes, personal thesis PDFs and approval pages, and journal PDFs. No license was added.

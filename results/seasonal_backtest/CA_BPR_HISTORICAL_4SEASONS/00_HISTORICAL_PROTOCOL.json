@@ -1,0 +1,22 @@
+{
+  "version": "historical-four-seasons-v1",
+  "cutoff": "2019-03-01",
+  "end_exclusive": "2020-03-01",
+  "min_train": 5,
+  "dim": 64,
+  "base_epochs": 18,
+  "ca_epochs": 12,
+  "steps": 600000,
+  "seed": 42,
+  "ca_seed": 2027,
+  "n_eval_requested": 5000,
+  "n_eval_selected": 5000,
+  "n_train_users": 381573,
+  "n_warm_items": 49077,
+  "n_train_events": 5379528,
+  "source_cache": "16dcdb3c29aa3bc6",
+  "source_chron": "0ccd52947d2731b8c3",
+  "cohort_sha": "42237b19cf40a752a8b940400d23d3dcf2407dc0f02f43f03a7336e919bb6b78",
+  "early_train_user_map_sha": "70f0adc9b3a9801e53e5dde9840ccd8beffa6e45c12eefb50a58f0a70bdc601c",
+  "early_train_item_map_sha": "ce22424f954a8223a7c005899265bbea66ea9242141abc55f8c495f51dcc1703"
+}

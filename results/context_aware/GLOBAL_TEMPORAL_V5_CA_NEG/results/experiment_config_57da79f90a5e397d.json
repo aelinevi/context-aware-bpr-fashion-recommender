@@ -1,0 +1,35 @@
+{
+  "version": "v5-joint-context-neg-v1",
+  "source_model_sig": "846928d506b1d8fd",
+  "source_prep_sig": "16dcdb3c29aa3bc6",
+  "source_baseline_stamp": {
+    "bytes": 235509832,
+    "mtime_ns": 1793953548259330000
+  },
+  "source_cache_stamp": {
+    "bytes": 721777890,
+    "mtime_ns": 1793952726095216000
+  },
+  "seed": 2027,
+  "dim": 64,
+  "epochs": 12,
+  "sampled_updates_per_epoch": 600000,
+  "k": 10,
+  "fixed_bonus": 0.3,
+  "lr": 0.005,
+  "reg_factors": 0.002,
+  "reg_context": 0.003,
+  "reg_rule": 0.002,
+  "patience": 3,
+  "val_every": 2,
+  "earlystop_n": 2000,
+  "tune_n": 3000,
+  "early_users_hash": "f4338305f8ce733c",
+  "tune_users_hash": "dc1ff69098055224",
+  "negative_sampling": {
+    "pop": 0.55,
+    "in_season": 0.22,
+    "out_season": 0.13,
+    "in_activity": 0.1
+  }
+}

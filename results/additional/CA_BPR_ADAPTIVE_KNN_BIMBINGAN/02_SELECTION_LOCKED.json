@@ -1,0 +1,132 @@
+{
+  "status": "LOCKED_ON_TUNE_ONLY",
+  "selected_policy": {
+    "name": "static_knn8",
+    "short_le": -1,
+    "long_ge": 1000000000,
+    "short": 8,
+    "mid": 8,
+    "long": 8
+  },
+  "reference_policy": {
+    "name": "static_knn8",
+    "short_le": -1,
+    "long_ge": 1000000000,
+    "short": 8,
+    "mid": 8,
+    "long": 8
+  },
+  "tune_ndcg_selected": 0.00798860017832903,
+  "tune_ndcg_reference": 0.00798860017832903,
+  "thresholds_and_weights_predeclared": [
+    {
+      "name": "static_knn8",
+      "short_le": -1,
+      "long_ge": 1000000000,
+      "short": 8,
+      "mid": 8,
+      "long": 8
+    },
+    {
+      "name": "static_knn6",
+      "short_le": -1,
+      "long_ge": 1000000000,
+      "short": 6,
+      "mid": 6,
+      "long": 6
+    },
+    {
+      "name": "long50_to_pure",
+      "short_le": -1,
+      "long_ge": 50,
+      "short": 8,
+      "mid": 8,
+      "long": 0
+    },
+    {
+      "name": "long80_to_pure",
+      "short_le": -1,
+      "long_ge": 80,
+      "short": 8,
+      "mid": 8,
+      "long": 0
+    },
+    {
+      "name": "long50_to_knn4",
+      "short_le": -1,
+      "long_ge": 50,
+      "short": 8,
+      "mid": 8,
+      "long": 4
+    },
+    {
+      "name": "long50_to_knn6",
+      "short_le": -1,
+      "long_ge": 50,
+      "short": 8,
+      "mid": 8,
+      "long": 6
+    },
+    {
+      "name": "long80_to_knn4",
+      "short_le": -1,
+      "long_ge": 80,
+      "short": 8,
+      "mid": 8,
+      "long": 4
+    },
+    {
+      "name": "short4_knn10",
+      "short_le": 4,
+      "long_ge": 1000000000,
+      "short": 10,
+      "mid": 8,
+      "long": 8
+    },
+    {
+      "name": "short9_knn10",
+      "short_le": 9,
+      "long_ge": 1000000000,
+      "short": 10,
+      "mid": 8,
+      "long": 8
+    },
+    {
+      "name": "short4_knn10_long50_pure",
+      "short_le": 4,
+      "long_ge": 50,
+      "short": 10,
+      "mid": 8,
+      "long": 0
+    },
+    {
+      "name": "short9_knn10_long50_pure",
+      "short_le": 9,
+      "long_ge": 50,
+      "short": 10,
+      "mid": 8,
+      "long": 0
+    },
+    {
+      "name": "short4_knn10_long50_knn4",
+      "short_le": 4,
+      "long_ge": 50,
+      "short": 10,
+      "mid": 8,
+      "long": 4
+    },
+    {
+      "name": "short9_knn10_long50_knn4",
+      "short_le": 9,
+      "long_ge": 50,
+      "short": 10,
+      "mid": 8,
+      "long": 4
+    }
+  ],
+  "source_signature": "9966c93d8c23043b2c",
+  "tune_users_sha256": "b9f5b2f42109ef9b8366bac823ad822837843e500977c5c3a7db6d5c436936df",
+  "confirm_users_sha256": "768156a09851f67977a29efea863389bd5df0115418209e9ebe70bb116666734",
+  "no_confirm_data_used_in_selection": true,
+  "note": "The 2020 validation has historically been reused. This is an exploratory confirmation only."
+}
