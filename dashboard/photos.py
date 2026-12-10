@@ -2,11 +2,8 @@
 Never modifies model candidate set based on image availability.
 """
 from __future__ import annotations
-from io import BytesIO
 from pathlib import Path
 import os
-
-from PIL import Image, ImageOps
 
 EXTS=('.jpg','.jpeg','.png','.webp')
 
@@ -56,16 +53,3 @@ class PhotoResolver:
                             idx.setdefault(norm,os.path.join(base,f))
             self._index=idx
         return self._index.get(k)
-
-
-def thumbnail(path, size=(480,640)):
-    """Contain rather than crop catalog photos, for consistent cards."""
-    if not path:return None
-    try:
-        with Image.open(path) as im:
-            im=ImageOps.exif_transpose(im).convert('RGB')
-            im.thumbnail(size,Image.Resampling.LANCZOS)
-            canvas=Image.new('RGB',size,'#eeeae5')
-            canvas.paste(im,((size[0]-im.width)//2,(size[1]-im.height)//2))
-            out=BytesIO();canvas.save(out,'JPEG',quality=86);return out.getvalue()
-    except (OSError,ValueError):return None

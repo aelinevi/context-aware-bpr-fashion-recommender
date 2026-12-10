@@ -1,5 +1,6 @@
 """FashionLab editorial UI. Reuses existing scorer, exports, and image resolver."""
 from __future__ import annotations
+from io import BytesIO
 from pathlib import Path
 import json, html
 import random
@@ -7,8 +8,9 @@ from zipfile import BadZipFile
 import numpy as np
 import pandas as pd
 import streamlit as st
+from PIL import Image, ImageOps
 from engine import MODELS, SEASONS, AssetError, load_assets, recommend_all, source_history
-from photos import PhotoResolver, article_id10, find_image_root, thumbnail
+from photos import PhotoResolver, article_id10, find_image_root
 from validation_hits import TargetError, hit_rows, read_validation_targets
 
 APP=Path(__file__).resolve().parent
@@ -53,6 +55,18 @@ def catalog_load(path,stamp):
     return tab.drop_duplicates('article_id',keep='last').set_index('article_id').to_dict(orient='index')
 @st.cache_resource(show_spinner=False)
 def resolver(folder):return PhotoResolver(folder)
+def thumbnail(path, size=(480,640)):
+    """Contain rather than crop catalog photos, for consistent cards."""
+    if not path:return None
+    try:
+        with Image.open(path) as im:
+            im=ImageOps.exif_transpose(im).convert('RGB')
+            im.thumbnail(size,Image.Resampling.LANCZOS)
+            canvas=Image.new('RGB',size,'#eeeae5')
+            canvas.paste(im,((size[0]-im.width)//2,(size[1]-im.height)//2))
+            out=BytesIO();canvas.save(out,'JPEG',quality=86);return out.getvalue()
+    except (OSError,ValueError):return None
+
 @st.cache_data(show_spinner=False,max_entries=400)
 def cached_thumb(path,mtime,size):return thumbnail(path,size)
 
