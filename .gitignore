@@ -26,3 +26,26 @@ HF_CACHE/
 .vscode/
 *.log
 *.tmp
+
+# FashionLab local data and settings
+/dashboard/config.json
+**/.streamlit/secrets.toml
+secrets/
+secrets.toml
+secrets.json
+credentials.json
+*.secret
+*.secrets
+*api_key*
+*api-key*
+models_export/
+HF_DOWNLOAD/
+images/
+hm_images/
+data image/
+data images/
+articles_final.csv
+articles.csv
+customers.csv
+transactions_train.csv
+sample_submission.csv
